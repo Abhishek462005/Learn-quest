@@ -1,0 +1,13 @@
+{
+    "name": "learnquest/pdf-reports",
+    "description": "LearnQuest assessment system with PDF report generation",
+    "type": "project",
+    "require": {
+        "dompdf/dompdf": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LearnQuest\\": "src/"
+        }
+    }
+}
